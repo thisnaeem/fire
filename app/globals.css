@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-outfit: var(--font-outfit);
+}
+
+:root {
+  --font-sans: var(--font-outfit);
+}
+
+body {
+  font-family: var(--font-outfit), sans-serif;
+}
+
+/* Custom Slider Styling */
+input[type='range'] {
+  @apply appearance-none bg-transparent cursor-pointer;
+}
+
+input[type='range']::-webkit-slider-runnable-track {
+  @apply bg-slate-200 h-2 rounded-full;
+}
+
+input[type='range']::-webkit-slider-thumb {
+  @apply appearance-none w-5 h-5 bg-indigo-600 rounded-full border-4 border-white shadow-lg -mt-1.5 transition-transform duration-200;
+}
+
+input[type='range']:active::-webkit-slider-thumb {
+  @apply scale-125;
+}
+
+input[type='range']::-moz-range-track {
+  @apply bg-slate-200 h-2 rounded-full;
+}
+
+input[type='range']::-moz-range-thumb {
+  @apply w-5 h-5 bg-indigo-600 rounded-full border-4 border-white shadow-lg transition-transform duration-200;
+}
